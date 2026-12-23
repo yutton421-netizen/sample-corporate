@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>株式会社山田建設｜制作サンプル</title>
+<meta name="description" content="建設会社のコーポレートサイトの制作サンプルです（架空の会社です）。事業紹介・施工事例・採用・会社概要の構成です。">
+<style>
+:root{--ink:#20242a;--navy:#22314e;--accent:#b98a2f;--bg:#fff;--bg2:#f4f5f7;--line:#dde1e7;--radius:4px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--ink);font-size:16px;line-height:1.8}
+img{max-width:100%;display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:0 auto}
+.logo{font-weight:700;font-size:20px;letter-spacing:.08em;color:var(--navy)}
+nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-size:14px}
+.hero{position:relative;min-height:78svh;display:flex;align-items:flex-end;color:#fff}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,22,38,.1),rgba(15,22,38,.75))}
+.hero .inner{position:relative;z-index:1;padding:48px 0 56px;width:100%}
+.sample-tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.6);padding:2px 12px;border-radius:99px;font-size:12px;letter-spacing:.08em}
+.hero h1{font-size:32px;line-height:1.45;letter-spacing:.05em;margin:16px 0 12px}
+section{padding:72px 0}
+section.alt{background:var(--bg2)}
+.label{color:var(--accent);font-size:12px;letter-spacing:.28em;font-weight:700}
+h2{font-size:26px;line-height:1.5;margin:8px 0 28px;letter-spacing:.03em}
+.cards{display:grid;gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card h3{font-size:19px;margin-bottom:8px}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:1px solid var(--line);padding:12px 16px;text-align:left;font-size:15px}
+th{background:var(--bg2);width:30%;white-space:nowrap}
+.btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:var(--radius)}
+footer{background:var(--navy);color:#cfd6e2;padding:36px 0;text-align:center;font-size:13px}
+@media(min-width:768px){.hero h1{font-size:44px}.cards{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">株式会社山田建設</div>
+  <nav><a href="#business">事業紹介</a><a href="#works">施工事例</a><a href="#recruit">採用</a><a href="#company">会社概要</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <img class="bg" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1600&auto=format&fit=crop" alt="建設現場の風景" fetchpriority="high">
+    <div class="inner wrap">
+      <span class="sample-tag">制作サンプル（架空の会社です）</span>
+      <h1>地域の現場を、<br>まじめに建てる。</h1>
+      <p>土木・建築・リフォームの総合建設会社。公共工事から個人住宅まで、現場ごとに担当者が最後まで伴走します。</p>
+    </div>
+  </div>
+
+  <section id="business">
+    <div class="wrap">
+      <div class="label">BUSINESS</div>
+      <h2>事業紹介</h2>
+      <div class="cards">
+        <div class="card"><h3>土木工事</h3><p>道路・河川・造成などの公共インフラ工事。安全管理と工程管理を徹底し、地域の暮らしの土台を支えます。</p></div>
+        <div class="card"><h3>建築工事</h3><p>店舗・事務所・工場などの新築と改修。設計段階から施工を見据えた提案を行います。</p></div>
+        <div class="card"><h3>住宅リフォーム</h3><p>水まわり、外壁、耐震補強まで。住みながらの工事にも配慮した工程で進めます。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt">
+    <div class="wrap">
+      <div class="label">WORKS</div>
+      <h2>施工事例</h2>
+      <div class="cards">
+        <div class="card"><h3>市道改良工事</h3><p>歩道の拡幅と舗装の打ち替え。通学路の安全確保を優先した工程で完工しました。</p></div>
+        <div class="card"><h3>食品工場の増築</h3><p>稼働中の工場に配慮し、夜間と休日に工程を分けて施工。操業を止めずに引き渡しました。</p></div>
+        <div class="card"><h3>戸建て住宅の耐震改修</h3><p>耐震診断から補強工事、内装の復旧までを一貫して担当しました。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recruit">
+    <div class="wrap">
+      <div class="label">RECRUIT</div>
+      <h2>採用情報</h2>
+      <p style="max-width:640px;margin-bottom:24px">現場監督と土木作業員を募集しています。資格取得の支援制度があり、未経験から現場の段取りを覚えていけます。まずは現場見学からどうぞ。</p>
+      <a class="btn" href="mailto:sample@example.com?subject=%E6%8E%A1%E7%94%A8%E3%81%AE%E7%9B%B8%E8%AB%87">採用について問い合わせる</a>
+    </div>
+  </section>
+
+  <section id="company" class="alt">
+    <div class="wrap">
+      <div class="label">COMPANY</div>
+      <h2>会社概要</h2>
+      <table>
+        <tr><th>会社名</th><td>株式会社山田建設（架空の会社です）</td></tr>
+        <tr><th>事業内容</th><td>土木工事／建築工事／住宅リフォーム</td></tr>
+        <tr><th>所在地</th><td>サンプル県サンプル市（制作サンプルのため架空です）</td></tr>
+        <tr><th>お問い合わせ</th><td>メールにて受け付けています</td></tr>
+      </table>
+    </div>
+  </section>
+</main>
+<footer>株式会社山田建設（架空の会社です。このページはWeb制作の制作サンプルです）</footer>
+</body>
+</html>
